@@ -1,0 +1,9 @@
+{
+  "name": "statusbar",
+  "description": "Real-time status bar for Claude Code — context, usage, cost, RAM and more",
+  "author": {
+    "name": "mstoliarov",
+    "email": "mstoliarov@gmail.com"
+  },
+  "version": "1.0.0"
+}
